@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #28243b;
+  background: #f5f4f8;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 34px 24px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: white;
+  background: #6250a4;
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-copy strong {
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+}
+
+.brand-copy span {
+  color: #888397;
+  font-size: 12px;
+}
+
+.lab-tag {
+  margin-left: auto;
+  color: #6250a4;
+  background: #ebe7f6;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin: 48px 0 24px;
+}
+
+.eyebrow {
+  color: #887fa3;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  margin: 0 0 9px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(30px, 5vw, 42px);
+  letter-spacing: -0.05em;
+  margin-bottom: 8px;
+}
+
+h1 span {
+  color: #7866b6;
+}
+
+.subtitle {
+  color: #898597;
+  font-size: 14px;
+  margin: 0;
+}
+
+.price-chip {
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 13px;
+  padding: 11px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 130px;
+}
+
+.price-chip span {
+  color: #8e899a;
+  font-size: 11px;
+}
+
+.price-chip strong {
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+}
+
+.money-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background: #6250a4;
+  border-radius: 18px;
+  padding: 26px 30px;
+  box-shadow: 0 12px 28px rgba(83, 67, 145, 0.13);
+}
+
+.money-label {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  opacity: 0.78;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.money-card h2 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(30px, 5vw, 38px);
+  letter-spacing: -0.04em;
+  margin-bottom: 5px;
+}
+
+.money-note {
+  color: #e1dcf1;
+  font-size: 12px;
+  margin: 0;
+}
+
+.money-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-family: Manrope;
+  font-weight: 800;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #eceaf1;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 5px 18px rgba(36, 28, 67, 0.025);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.count-pill {
+  background: #f1eff7;
+  color: #6a5b9e;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  color: #9994a4;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+  padding: 0 8px 12px;
+}
+
+td {
+  border-top: 1px solid #f0eef4;
+  padding: 13px 8px;
+  font-size: 12px;
+  color: #625e70;
+}
+
+td:first-child {
+  color: #302c40;
+}
+
+td strong {
+  font-weight: 600;
+}
+
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  margin-right: 9px;
+  vertical-align: middle;
+  border-radius: 9px;
+  background: #eeeaf7;
+  color: #6655a1;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.amount {
+  color: #4f4383;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.table-foot {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eeeaf2;
+  margin-top: 3px;
+  padding: 14px 8px 0;
+  color: #8d8798;
+  font-size: 11px;
+}
+
+.table-foot strong {
+  color: #39344b;
+  font-size: 13px;
+}
+
+.form-panel h3 {
+  margin-bottom: 7px;
+}
+
+.form-help {
+  color: #918c9d;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 19px;
+}
+
+label {
+  display: block;
+  color: #514c60;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 13px 0 7px;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #e8e5ee;
+  border-radius: 9px;
+  outline: none;
+  padding: 11px 12px;
+  color: #302c40;
+  background: #fdfcfe;
+  font-size: 12px;
+}
+
+input:focus {
+  border-color: #8876c1;
+  box-shadow: 0 0 0 3px #f0edf8;
+}
+
+input::placeholder {
+  color: #b3afbb;
+}
+
+.button-row {
+  display: flex;
+  gap: 9px;
+  margin-top: 17px;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 15px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.primary-btn {
+  background: #6250a4;
+  color: white;
+  flex: 1;
+}
+
+.secondary-btn {
+  background: #efedf5;
+  color: #6250a4;
+  flex: 1;
+}
+
+.notice {
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-size: 11px;
+  margin: 13px 0 0;
+}
+
+.notice.success {
+  background: #edf7f0;
+  color: #34734a;
+}
+
+.notice.error {
+  background: #fff0f0;
+  color: #b44747;
+}
+
+.small-note {
+  color: #aaa5b2;
+  font-size: 10px;
+  margin: 13px 0 0;
+}
+
+.empty-state {
+  color: #9993a3;
+  font-size: 12px;
+  padding: 16px 8px;
+}
+
+footer {
+  color: #aaa5b2;
+  font-size: 10px;
+  text-align: center;
+  padding: 24px 0 0;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 22px 16px;
+  }
+
+  .intro {
+    margin-top: 34px;
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .money-card {
+    padding: 22px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
